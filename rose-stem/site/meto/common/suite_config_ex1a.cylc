@@ -71,7 +71,7 @@
 {% elif site_vars["host_ex"] == "exz" %}
             BIG_DATA_DIR = '/common/internal/lfricdir/data'
 {% else %}
-            BIG_DATA_DIR = '/data/users/lfricadmin/data'
+            BIG_DATA_DIR = '/data/users/pierre.siddall/LFRIC_DATA'
 {% endif %}
             TARGET_PLATFORM = 'meto-ex1a'
             RUN_METHOD = 'mpiexec'
